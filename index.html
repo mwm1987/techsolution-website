@@ -23,7 +23,15 @@
 .logo-slide{flex-wrap:wrap;justify-content:center}
 .logo-slide:nth-child(2){display:none}
 </style>
-</head>
+<style>
+.contact-links{display:flex!important;flex-direction:column;gap:8px!important}
+.contact-links .contact-link{display:flex!important;align-items:center;gap:12px!important;padding:10px 12px!important;min-height:0!important;font-size:14px!important;border-radius:6px!important}
+.contact-links .contact-link>span{min-width:0;display:flex;flex-direction:column;gap:2px}
+.contact-links .contact-link strong{font-size:13px!important;line-height:1.3}
+.contact-links .contact-link span span{font-size:14px!important;line-height:1.4;overflow-wrap:anywhere}
+.contact-symbol{flex:0 0 20px;color:currentColor}
+.contact-links .contact-notice{padding:8px 12px!important;font-size:13px!important}
+</style></head>
 
 <body>
   <canvas id="matrix" aria-hidden="true"></canvas>
@@ -47,7 +55,7 @@
           <li><a href="#proceso">Proceso</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#representacion">Representación</a></li>
+          <li><a href="#representacion">Alianzas</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
 
@@ -513,8 +521,8 @@
     <section class="section section-anchor" id="representacion">
       <div class="container representation-grid">
         <div class="representation-copy reveal">
-          <span class="kicker">Representación LATAM</span>
-          <h2>Representación técnica-comercial para Latinoamérica</h2>
+          <span class="kicker">Alianzas estratégicas</span>
+          <h2>Alianzas estratégicas y servicios de ingeniería</h2>
           <p class="representation-text">
             TechSolutions puede actuar como socio técnico-comercial local en Argentina para empresas internacionales de ingeniería de control que buscan soporte de habla hispana en Latinoamérica.
           </p>
@@ -566,14 +574,10 @@
           </p>
 
           <div class="contact-links">
-            <a class="contact-link" href="tel:+542974176615">
-              
-              <span><strong>Teléfono</strong><span>+54 297 417 6615</span></span>
+            <a class="contact-link" href="tel:+542974176615"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg><span><strong>Teléfono</strong><span>+54 297 417 6615</span></span>
             </a>
 
-            <a class="contact-link" href="mailto:techsolution.cod@gmail.com">
-              
-              <span><strong>Email</strong><span>techsolution.cod@gmail.com</span></span>
+            <a class="contact-link" href="mailto:techsolution.cod@gmail.com"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>Email</strong><span>techsolution.cod@gmail.com</span></span>
             </a>
 
             <div class="contact-notice reveal">
@@ -581,9 +585,7 @@
               <p>Contacto corporativo disponible para consultas sobre alianzas internacionales.</p>
             </div>
 
-            <a class="contact-link" href="https://wa.me/542974176615" target="_blank" rel="noopener">
-              
-              <span><strong>WhatsApp</strong><span>Enviar mensaje directo</span></span>
+            <a class="contact-link" href="https://wa.me/542974176615" target="_blank" rel="noopener"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.5a8.5 8.5 0 1 1 16.3-4z"/><path d="M9 8c-2 2 3 7 5 5l1-1"/></svg><span><strong>WhatsApp</strong><span>Enviar mensaje directo</span></span>
             </a>
           </div>
         </article>
