@@ -13,6 +13,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css?v=2.2">
+<style>
+.kicker::before,.kicker::after,.eyebrow::before,.eyebrow::after{display:none!important}
+#matrix,.noise,.orb,.floating-chip,.representation-visual{visibility:hidden;pointer-events:none}
+.gradient-text{background:none!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
+.glass,.btn,.logo-card{box-shadow:none!important;backdrop-filter:none!important}
+.btn,.service-card,.capability-card,.portfolio-card{border-radius:6px!important}
+.logo-ticker{animation:none!important;flex-wrap:wrap}
+.logo-slide{flex-wrap:wrap;justify-content:center}
+.logo-slide:nth-child(2){display:none}
+</style>
 </head>
 
 <body>
@@ -60,10 +70,10 @@
     <section class="hero section-anchor" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="kicker">Software + Automatización Industrial</span>
+          <span class="kicker">Ingeniería industrial y software</span>
           <h1>Automatización industrial, ingeniería de control y <span class="gradient-text">soluciones de software desde Argentina.</span></h1>
           <p class="hero-subtitle">
-            Creamos aplicaciones móviles, páginas web, software para Windows y sistemas de automatización industrial con PLC, HMI y SCADA.
+            Desarrollamos sistemas de control industrial, PLC, HMI y SCADA, integración robótica y puesta en marcha. También desarrollamos software empresarial, aplicaciones móviles y web.
           </p>
 
           <div class="hero-actions">
@@ -225,7 +235,7 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Servicios</span>
-          <h2>Software moderno + ingeniería de control en un solo lugar.</h2>
+          <h2>Automatización industrial y desarrollo de software.</h2>
           <p>
             TechSolutions puede ayudarte desde una web profesional hasta una app conectada a Firebase, un software Windows interno o una integración industrial con PLC.
           </p>
@@ -233,7 +243,19 @@
 
         <div class="services-grid">
           <article class="service-card glass reveal">
-            <div class="service-icon">📱</div>
+            
+            <h3>Automatización industrial</h3>
+            <p>Servicios de ingeniería para control industrial, PLC, HMI, SCADA, integración y soporte en planta.</p>
+            <ul class="feature-list">
+              <li>Programación multimarcas de PLC</li>
+              <li>Studio 5000, Siemens, HMI/SCADA</li>
+              <li>Puesta en marcha y troubleshooting</li>
+              <li>Soporte a producción</li>
+            </ul>
+          </article>
+
+          <article class="service-card glass reveal">
+            
             <h3>Aplicaciones móviles</h3>
             <p>Apps modernas para Android/iOS con buena experiencia de usuario, backend y escalabilidad.</p>
             <ul class="feature-list">
@@ -245,7 +267,7 @@
           </article>
 
           <article class="service-card glass reveal">
-            <div class="service-icon">🌐</div>
+            
             <h3>Desarrollo web</h3>
             <p>Páginas y plataformas web rápidas, responsivas, profesionales y orientadas a conversión.</p>
             <ul class="feature-list">
@@ -257,7 +279,7 @@
           </article>
 
           <article class="service-card glass reveal">
-            <div class="service-icon">🖥️</div>
+            
             <h3>Software para Windows</h3>
             <p>Herramientas internas, automatización de tareas, sistemas de escritorio y prototipos funcionales.</p>
             <ul class="feature-list">
@@ -265,18 +287,6 @@
               <li>Automatización de procesos</li>
               <li>Reportes y bases de datos</li>
               <li>Integración con APIs</li>
-            </ul>
-          </article>
-
-          <article class="service-card glass reveal">
-            <div class="service-icon">⚙️</div>
-            <h3>Automatización industrial</h3>
-            <p>Servicios de ingeniería para control industrial, PLC, HMI, SCADA, integración y soporte en planta.</p>
-            <ul class="feature-list">
-              <li>Programación multimarcas de PLC</li>
-              <li>Studio 5000, Siemens, HMI/SCADA</li>
-              <li>Puesta en marcha y troubleshooting</li>
-              <li>Soporte a producción</li>
             </ul>
           </article>
 
@@ -299,61 +309,61 @@
 
         <div class="capabilities-grid reveal">
           <article class="capability-card glass">
-            <span class="capability-icon">🛠️</span>
+            
             <h3>Resolución de fallas de PLC</h3>
             <p>Diagnóstico y resolución rápida de fallas en controladores lógicos programables.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">📊</span>
+            
             <h3>Soporte HMI/SCADA</h3>
             <p>Mantenimiento, desarrollo y optimización de interfaces de operación y sistemas SCADA.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">⚙️</span>
+            
             <h3>Integración de sistemas de control</h3>
             <p>Conexión e integración de plataformas de hardware y software industrial.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">🌐</span>
+            
             <h3>Redes industriales</h3>
             <p>Configuración y diagnóstico de redes industriales y protocolos de comunicación.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">🚀</span>
+            
             <h3>Soporte en puesta en marcha</h3>
             <p>Acompañamiento en sitio y validación de sistemas de automatización durante el arranque.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">📞</span>
+            
             <h3>Soporte técnico remoto</h3>
             <p>Asistencia remota eficiente para resolver incidencias de automatización de manera ágil.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">🔍</span>
+            
             <h3>Relevamientos de sitio</h3>
             <p>Inspecciones técnicas de campo para documentar el estado actual de sistemas de control.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">📝</span>
+            
             <h3>Informes técnicos</h3>
             <p>Elaboración de reportes de diagnóstico, propuestas de mejora y especificaciones.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">🗣️</span>
+            
             <h3>Coordinación de clientes</h3>
             <p>Enlace y gestión de proyectos con clientes de habla hispana en Latinoamérica.</p>
           </article>
 
           <article class="capability-card glass">
-            <span class="capability-icon">💼</span>
+            
             <h3>Soporte para propuestas</h3>
             <p>Asistencia en la cotización y definición técnica de alcances para proyectos.</p>
           </article>
@@ -361,6 +371,7 @@
       </div>
     
 
+    </section>
     <!-- PROCESS -->
     <section class="section section-anchor" id="proceso">
       <div class="container process">
@@ -423,7 +434,7 @@
         <div class="portfolio-grid">
           <article class="portfolio-card glass reveal">
             <div class="portfolio-top">
-              <span class="portfolio-icon">📲</span>
+              
               <span class="portfolio-tag">Mobile</span>
             </div>
             <div class="portfolio-body">
@@ -434,7 +445,7 @@
 
           <article class="portfolio-card glass reveal">
             <div class="portfolio-top">
-              <span class="portfolio-icon">🏭</span>
+              
               <span class="portfolio-tag">Industrial</span>
             </div>
             <div class="portfolio-body">
@@ -445,7 +456,7 @@
 
           <article class="portfolio-card glass reveal">
             <div class="portfolio-top">
-              <span class="portfolio-icon">💼</span>
+              
               <span class="portfolio-tag">Business</span>
             </div>
             <div class="portfolio-body">
@@ -460,6 +471,7 @@
       </div>
     </section>
 
+    <section class="section section-anchor" id="industrias"><div class="container"><div class="section-head"><h2>Industrias y experiencia técnica</h2><p>Automotriz y autopartes, alimentos, envases, metalmecánica y farmacéutica: sectores objetivo para proyectos de control y modernización.</p><p>Experiencia profesional en proyectos vinculados a GM y Cummins: Bodyshop, robots Fanuc, PLC Allen-Bradley e integración de señales e interlocks Atlas Copco desde el PLC.</p><a class="btn" href="#contacto">Solicitar reunión técnica</a></div></div></section>
     <!-- ABOUT -->
     <section class="section section-anchor" id="nosotros">
       <div class="container about-grid">
@@ -509,7 +521,7 @@
           
           <div class="partnership-details">
             <div class="detail-item">
-              <span class="detail-icon">📋</span>
+              
               <div class="detail-content">
                 <strong>Rol propuesto</strong>
                 <p>Representante Técnico de Habla Hispana – Latinoamérica.</p>
@@ -517,7 +529,7 @@
             </div>
             
             <div class="detail-item">
-              <span class="detail-icon">🛡️</span>
+              
               <div class="detail-content">
                 <strong>Sin autoridad contractual</strong>
                 <p>TechSolutions puede apoyar en el desarrollo de oportunidades, la coordinación técnica y la comunicación con el cliente, mientras que las propuestas comerciales y los contratos finales son aprobados por la empresa principal.</p>
@@ -526,7 +538,7 @@
           </div>
 
           <div class="partnership-badge glass">
-            <span class="badge-icon">🤝</span>
+            
             <div class="badge-text">
               <strong>Socio Técnico Local</strong>
               <span>Estructura flexible y soporte comercial para clientes regionales.</span>
@@ -555,22 +567,22 @@
 
           <div class="contact-links">
             <a class="contact-link" href="tel:+542974176615">
-              <i>☎</i>
+              
               <span><strong>Teléfono</strong><span>+54 297 417 6615</span></span>
             </a>
 
             <a class="contact-link" href="mailto:techsolution.cod@gmail.com">
-              <i>✉</i>
+              
               <span><strong>Email</strong><span>techsolution.cod@gmail.com</span></span>
             </a>
 
             <div class="contact-notice reveal">
-              <span class="notice-icon">🌐</span>
+              
               <p>Contacto corporativo disponible para consultas sobre alianzas internacionales.</p>
             </div>
 
             <a class="contact-link" href="https://wa.me/542974176615" target="_blank" rel="noopener">
-              <i>☘</i>
+              
               <span><strong>WhatsApp</strong><span>Enviar mensaje directo</span></span>
             </a>
           </div>
