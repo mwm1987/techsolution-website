@@ -6,6 +6,14 @@ const langButtons = document.querySelectorAll(".lang-btn");
 
 const translations = {
   en: {
+    "Optimización de estaciones automatizadas": "Optimization of automated stations",
+    "Diagnóstico de fallas, modificaciones de secuencias, integración de visión artificial y soporte a producción.": "Troubleshooting, sequence modifications, machine vision integration and production support.",
+    "Ensamblaje de baterías": "Battery assembly",
+    "Puesta en marcha y optimización de una línea de ensamblaje de baterías.": "Commissioning and optimization of a battery assembly line.",
+    "Automatización de yacimientos petroleros": "Oilfield automation",
+    "Instrumentación, telemetría de pozos, supervisión y mantenimiento de sistemas de control en yacimientos operados por Pan American Energy.": "Instrumentation, well telemetry, supervision and maintenance of control systems in oilfields operated by Pan American Energy.",
+    "Automatización de procesos de fabricación automotriz.": "Automation of automotive manufacturing processes.",
+    "Puesta en marcha de sistemas robotizados.": "Commissioning of robotic systems.",
     "Alianzas": "Partnerships",
     "Alianzas estratégicas": "Strategic partnerships",
     "Alianzas estratégicas y servicios de ingeniería": "Strategic partnerships and engineering services",
