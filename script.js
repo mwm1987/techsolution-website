@@ -6,6 +6,13 @@ const langButtons = document.querySelectorAll(".lang-btn");
 
 const translations = {
   en: {
+    "Ingeniería industrial y software": "Industrial engineering and software",
+    "Desarrollamos sistemas de control industrial, PLC, HMI y SCADA, integración robótica y puesta en marcha. También desarrollamos software empresarial, aplicaciones móviles y web.": "We develop industrial control systems, PLC, HMI and SCADA, robotic integration and commissioning. We also develop business software, mobile and web applications.",
+    "Automatización industrial y desarrollo de software.": "Industrial automation and software development.",
+    "Industrias y experiencia técnica": "Industries and technical experience",
+    "Automotriz y autopartes, alimentos, envases, metalmecánica y farmacéutica: sectores objetivo para proyectos de control y modernización.": "Automotive and components, food, packaging, metalworking and pharmaceuticals: target industries for controls and modernization projects.",
+    "Experiencia profesional en proyectos vinculados a GM y Cummins: Bodyshop, robots Fanuc, PLC Allen-Bradley e integración de señales e interlocks Atlas Copco desde el PLC.": "Professional experience in projects involving GM and Cummins: Bodyshop, Fanuc robots, Allen-Bradley PLCs and PLC-side integration of Atlas Copco signals and interlocks.",
+    "Solicitar reunión técnica": "Request a technical meeting",
     "Gemelo Digital": "Digital Twin",
     "Demostración de automatización industrial": "Industrial Automation Demonstration",
     "Celda robótica de paletizado controlada mediante PLC": "PLC-Controlled Robotic Palletizing Cell",
