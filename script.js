@@ -6,6 +6,15 @@ const langButtons = document.querySelectorAll(".lang-btn");
 
 const translations = {
   en: {
+    "Inteligencia artificial aplicada a la industria y los negocios": "Artificial intelligence for industry and business",
+    "Desarrollo de soluciones a medida, sujeto a evaluación técnica, disponibilidad de datos y validación de cada aplicación.": "Custom solution development, subject to technical assessment, data availability and application validation.",
+    "Mantenimiento predictivo y detección de anomalías": "Predictive maintenance and anomaly detection",
+    "Inspección inteligente y visión artificial": "Intelligent inspection and machine vision",
+    "Análisis de producción y detección de pérdidas": "Production analytics and loss detection",
+    "Asistentes inteligentes para documentación y mantenimiento": "Intelligent assistants for documentation and maintenance",
+    "Agentes de IA para tareas administrativas y comerciales": "AI agents for administrative and commercial tasks",
+    "Integración con SCADA, bases de datos y sistemas empresariales": "Integration with SCADA, databases and business systems",
+    "Inteligencia artificial": "Artificial intelligence",
     "Programación de PLC": "PLC programming",
     "Allen-Bradley, Siemens, Mitsubishi, Schneider Electric, Omron, Beckhoff, ABB y Toyopuc.": "Allen-Bradley, Siemens, Mitsubishi, Schneider Electric, Omron, Beckhoff, ABB and Toyopuc.",
     "HMI y SCADA": "HMI and SCADA",
