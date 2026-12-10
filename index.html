@@ -3,71 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
 
-  <title>TechSolutions | Tecnología, Innovación y Soluciones</title>
-  <meta name="description" content="TechSolutions desarrolla aplicaciones móviles, páginas web, software para Windows y soluciones de automatización industrial, PLC, HMI y SCADA." />
-  <meta name="theme-color" content="#06111f" />
+  <title>TechSolutions | Ingeniería de Control, Automatización y Software</title>
+  <meta name="description" content="TechSolutions desarrolla sistemas de control industrial, PLC, HMI, SCADA, integración robótica y soluciones de software empresarial, web, móvil e IA aplicada desde Argentina." />
+  <meta name="theme-color" content="#070d18" id="metaThemeColor" />
+  <link rel="icon" type="image/png" href="assets/techsolutions-logo.png" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("techsolutions-theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_) {}
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2.2">
-<style>
-.kicker::before,.kicker::after,.eyebrow::before,.eyebrow::after{display:none!important}
-#matrix,.noise,.orb,.floating-chip,.representation-visual{visibility:hidden;pointer-events:none}
-.gradient-text{background:none!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
-.glass,.btn,.logo-card{box-shadow:none!important;backdrop-filter:none!important}
-.btn,.service-card,.capability-card,.portfolio-card{border-radius:6px!important}
-.logo-ticker{animation:none!important;flex-wrap:wrap}
-.logo-slide{flex-wrap:wrap;justify-content:center}
-.logo-slide:nth-child(2){display:none}
-</style>
-<style>
-.contact-links{display:flex!important;flex-direction:column;gap:8px!important}
-.contact-links .contact-link{display:flex!important;align-items:center;gap:12px!important;padding:10px 12px!important;min-height:0!important;font-size:14px!important;border-radius:6px!important}
-.contact-links .contact-link>span{min-width:0;display:flex;flex-direction:column;gap:2px}
-.contact-links .contact-link strong{font-size:13px!important;line-height:1.3}
-.contact-links .contact-link span span{font-size:14px!important;line-height:1.4;overflow-wrap:anywhere}
-.contact-symbol{flex:0 0 20px;color:currentColor}
-.contact-links .contact-notice{padding:8px 12px!important;font-size:13px!important}
-</style><style>.project-media[hidden]{display:none}.project-media img,.project-media video{width:100%;height:auto;display:block;border-radius:4px}.project-media:not([hidden]){display:grid;gap:10px;margin-top:12px}#experiencia .portfolio-body{padding:22px}#experiencia .portfolio-grid{margin-bottom:24px}</style><style>@media(min-width:900px){#servicios .service-card:first-child{grid-column:1/-1}#servicios .service-card:first-child .feature-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}}</style><style>.industrial-service{grid-column:1/-1}.industrial-specialties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:16px 0 24px}.industrial-specialty{padding:14px 0;border-top:1px solid var(--border,rgba(128,128,128,.3))}.industrial-specialty h4{font-size:1rem;margin:0 0 6px}.industrial-specialty p{font-size:.92rem;line-height:1.5;margin:0}@media(max-width:650px){.industrial-specialties{grid-template-columns:1fr}}</style></head>
+  <link rel="stylesheet" href="styles.css?v=4.0">
+</head>
 
 <body>
-  <canvas id="matrix" aria-hidden="true"></canvas>
-  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+  </div>
 
   <header class="header" id="header">
     <div class="container">
       <nav class="nav" aria-label="Navegación principal">
         <a class="brand" href="#inicio" aria-label="TechSolutions inicio">
-          <img class="brand-logo" src="assets/techsolutions-logo.png" alt="Logo de TechSolutions">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 34" width="32" height="25" fill="none">
+              <path d="M5 4H27L24.6 9.5H17.8L11.8 30H5.6L11.6 9.5H2.6L5 4Z" fill="currentColor" />
+              <path d="M23.5 11.5H39.5L37.4 16.4H24.6C23.1 16.4 22.1 17.2 21.8 18.4C21.5 19.6 22.2 20.3 23.7 20.3H32.2C36.4 20.3 38.4 22.5 37.3 26.2C36.2 29.8 33.2 30 28.8 30H15.2L17.3 25.1H29.6C31.2 25.1 32.1 24.5 32.4 23.4C32.7 22.3 32 21.7 30.4 21.7H22.1C17.9 21.7 16 19.5 17.1 15.9C18.1 12.7 20.5 11.5 23.5 11.5Z" fill="var(--brand)" />
+            </svg>
+          </span>
           <span class="brand-text">
             <strong>TechSolutions</strong>
-            <span>Tecnología • Innovación • Soluciones</span>
+            <span>Ingeniería de control y software</span>
           </span>
         </a>
 
         <ul class="nav-links" id="navLinks">
-          <li><a href="#inicio" class="active">Inicio</a></li>
           <li><a href="#servicios">Servicios</a></li>
-
+          <li><a href="#experiencia">Experiencia</a></li>
           <li><a href="#proceso">Proceso</a></li>
-          <li><a href="#experiencia">Experiencia</a></li><li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#nosotros">Nosotros</a></li>
           <li><a href="#representacion">Alianzas</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
 
         <div class="nav-actions">
-          <div class="lang-selector">
+          <div class="lang-selector" role="group" aria-label="Idioma">
             <button class="lang-btn active" data-lang="es" type="button" aria-label="Cambiar idioma a español">ES</button>
-            <span class="lang-separator">/</span>
+            <span class="lang-separator" aria-hidden="true">/</span>
             <button class="lang-btn" data-lang="en" type="button" aria-label="Switch language to English">EN</button>
           </div>
-          <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar modo claro u oscuro">☾</button>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar modo claro u oscuro">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
           <a class="btn btn-small" href="#contacto">Cotizar</a>
-          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú">☰</button>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </nav>
     </div>
@@ -78,158 +84,222 @@
     <section class="hero section-anchor" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="kicker">Ingeniería industrial y software</span>
-          <h1>Automatización industrial, ingeniería de control y <span class="gradient-text">soluciones de software desde Argentina.</span></h1>
+          <div class="section-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+            <span>Ingeniería industrial y software</span>
+          </div>
+
+          <h1>Automatización industrial, ingeniería de control y soluciones de software desde Argentina.</h1>
+
           <p class="hero-subtitle">
             Desarrollamos sistemas de control industrial, PLC, HMI y SCADA, integración robótica y puesta en marcha. También desarrollamos software empresarial, aplicaciones móviles y web.
           </p>
 
           <div class="hero-actions">
-            <a class="btn" href="#contacto">Solicitar cotización</a>
-            <a class="btn secondary" href="#servicios">Ver servicios</a>
+            <a class="btn" href="#contacto">
+              <span>Solicitar cotización</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn secondary" href="#servicios">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+              <span>Ver servicios</span>
+            </a>
           </div>
 
           <div class="hero-metrics">
-            <div class="metric">
+            <div class="metric interactive-card">
+              <span class="metric-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+              </span>
               <strong>15+</strong>
               <span>Años en automatización y control</span>
             </div>
-            <div class="metric">
+            <div class="metric interactive-card">
+              <span class="metric-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
               <strong>6+</strong>
               <span>Años desarrollando software</span>
             </div>
-            <div class="metric">
+            <div class="metric interactive-card">
+              <span class="metric-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </span>
               <strong>24/7</strong>
               <span>Soporte según proyecto</span>
             </div>
           </div>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="orb"></div>
-          <div class="floating-chip chip-1">PLC • HMI • SCADA</div>
-          <div class="floating-chip chip-2">Flutter • Web • Windows</div>
-          <div class="floating-chip chip-3">Industrial Systems</div>
-          <div class="logo-card glass">
-            <div class="logo-card-inner">
-              <img src="assets/techsolutions-logo.png" alt="">
-            </div>
+        <aside class="hero-spec-panel interactive-card" aria-label="Alcance técnico y operativo">
+          <div class="spec-panel-header">
+            <span class="spec-panel-title">Alcance técnico y operativo</span>
+            <span class="spec-status"><span class="spec-status-dot" aria-hidden="true"></span>Operaciones internacionales</span>
           </div>
-        </div>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M20 9h2M20 15h2M2 9h2M2 15h2"/></svg>
+              </span>
+              <div>
+                <dt>Control y supervisión</dt>
+                <dd>PLC multimarcas, HMI, SCADA y telemetría</dd>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h12"/><path d="M12 20v-4"/><circle cx="12" cy="14" r="2"/><path d="m10.5 12.5-3.5-4.5"/><circle cx="6" cy="7" r="2"/><path d="m7.8 6.2 6.4-2.4"/><path d="m15 2 3 2-2 3"/></svg>
+              </span>
+              <div>
+                <dt>Robótica y visión</dt>
+                <dd>Celdas Fanuc y KUKA, inspección Cognex y control de movimiento</dd>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+              </span>
+              <div>
+                <dt>Redes e instrumentación</dt>
+                <dd>EtherNet/IP, Profinet, Profibus, DeviceNet y Modbus</dd>
+              </div>
+            </div>
+
+            <div class="spec-row">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              </span>
+              <div>
+                <dt>Software e IA aplicada</dt>
+                <dd>Sistemas web, móviles, escritorio e integración con planta</dd>
+              </div>
+            </div>
+          </dl>
+
+          <div class="spec-panel-footer">
+            <span class="spec-footer-label">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+              <span>Experiencia en campo</span>
+            </span>
+            <span class="spec-footer-value">Estados Unidos, Argentina y Sudáfrica</span>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- LOGO TICKER -->
-    <section class="logo-ticker-section">
+    <!-- PLC COMPATIBILITY TICKER -->
+    <section class="logo-ticker-section" aria-label="Compatibilidad multimarcas de PLC">
       <div class="container">
         <p class="ticker-label">Compatibilidad y experiencia multimarcas de PLC</p>
         <div class="logo-ticker-wrap">
           <div class="logo-ticker">
-            <!-- Loop 1 -->
             <div class="logo-slide">
               <div class="plc-brand-item ab-brand">
-                <svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true">
+                <svg viewBox="0 0 100 100" width="28" height="28" aria-hidden="true">
                   <polygon points="30,10 70,10 90,30 90,70 70,90 30,90 10,70 10,30" fill="currentColor" class="brand-color-fill" />
                   <text x="50" y="64" font-family="Arial, sans-serif" font-weight="900" font-size="34" fill="var(--bg)" text-anchor="middle">AB</text>
                 </svg>
                 <span>Allen-Bradley</span>
               </div>
               <div class="plc-brand-item siemens-brand">
-                <svg viewBox="0 0 200 40" width="100" height="20" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="32" fill="currentColor" class="brand-color-fill" letter-spacing="1">SIEMENS</text>
+                <svg viewBox="0 0 200 40" width="96" height="20" role="img" aria-label="Siemens">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="31" fill="currentColor" class="brand-color-fill" letter-spacing="1">SIEMENS</text>
                 </svg>
               </div>
               <div class="plc-brand-item schneider-brand">
-                <svg viewBox="0 0 240 50" width="130" height="28" aria-hidden="true">
-                  <rect x="0" y="5" width="40" height="40" rx="6" fill="currentColor" class="brand-color-fill" />
-                  <path d="M 10 32 C 15 22, 25 22, 30 14 C 28 26, 18 28, 10 32 Z" fill="var(--bg)" />
-                  <text x="50" y="33" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="currentColor">Schneider</text>
-                  <text x="150" y="33" font-family="Arial, sans-serif" font-weight="300" font-size="20" fill="currentColor">Electric</text>
+                <svg viewBox="0 0 240 50" width="126" height="26" role="img" aria-label="Schneider Electric">
+                  <rect x="0" y="7" width="36" height="36" rx="7" fill="currentColor" class="brand-color-fill" />
+                  <path d="M 9 31 C 14 21, 23 21, 28 14 C 26 25, 17 27, 9 31 Z" fill="var(--bg)" />
+                  <text x="46" y="32" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="currentColor">Schneider</text>
+                  <text x="143" y="32" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="currentColor">Electric</text>
                 </svg>
               </div>
               <div class="plc-brand-item mitsubishi-brand">
-                <svg viewBox="0 0 240 50" width="135" height="28" aria-hidden="true">
+                <svg viewBox="0 0 240 50" width="130" height="26" role="img" aria-label="Mitsubishi Electric">
                   <g fill="currentColor" class="brand-color-fill">
-                    <polygon points="25,5 33,19 25,33 17,19" />
-                    <polygon points="17,19 25,33 12,40 4,26" />
-                    <polygon points="33,19 46,26 38,40 25,33" />
+                    <polygon points="25,6 33,19 25,32 17,19" />
+                    <polygon points="17,19 25,32 12,39 4,26" />
+                    <polygon points="33,19 46,26 38,39 25,32" />
                   </g>
-                  <text x="56" y="25" font-family="'Arial Black', sans-serif" font-weight="900" font-size="14" fill="currentColor">MITSUBISHI</text>
-                  <text x="56" y="38" font-family="Arial, sans-serif" font-weight="800" font-size="10" fill="currentColor" letter-spacing="1">ELECTRIC</text>
+                  <text x="56" y="24" font-family="'Arial Black', sans-serif" font-weight="900" font-size="13.5" fill="currentColor">MITSUBISHI</text>
+                  <text x="56" y="37" font-family="Arial, sans-serif" font-weight="700" font-size="9.5" fill="currentColor" letter-spacing="1">ELECTRIC</text>
                 </svg>
               </div>
               <div class="plc-brand-item toyopuc-brand">
-                <svg viewBox="0 0 160 40" width="95" height="24" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="28" fill="currentColor" class="brand-color-fill" letter-spacing="1">TOYOPUC</text>
+                <svg viewBox="0 0 160 40" width="90" height="22" role="img" aria-label="Toyopuc">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="27" fill="currentColor" class="brand-color-fill" letter-spacing="0.8">TOYOPUC</text>
                 </svg>
               </div>
               <div class="plc-brand-item omron-brand">
-                <svg viewBox="0 0 140 40" width="85" height="24" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="30" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">OMRON</text>
+                <svg viewBox="0 0 140 40" width="80" height="22" role="img" aria-label="Omron">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="29" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">OMRON</text>
                 </svg>
               </div>
               <div class="plc-brand-item abb-brand">
-                <svg viewBox="0 0 100 40" width="55" height="22" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="34" fill="currentColor" class="brand-color-fill" letter-spacing="-1">ABB</text>
+                <svg viewBox="0 0 100 40" width="52" height="20" role="img" aria-label="ABB">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="33" fill="currentColor" class="brand-color-fill" letter-spacing="-0.5">ABB</text>
                 </svg>
               </div>
               <div class="plc-brand-item beckhoff-brand">
-                <svg viewBox="0 0 180 40" width="100" height="22" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="28" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">BECKHOFF</text>
+                <svg viewBox="0 0 180 40" width="96" height="20" role="img" aria-label="Beckhoff">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="27" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">BECKHOFF</text>
                 </svg>
               </div>
             </div>
-            <!-- Loop 2 (Duplicate for infinite loop) -->
-            <div class="logo-slide">
+            <!-- Loop 2 for seamless marquee -->
+            <div class="logo-slide" aria-hidden="true">
               <div class="plc-brand-item ab-brand">
-                <svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true">
+                <svg viewBox="0 0 100 100" width="28" height="28">
                   <polygon points="30,10 70,10 90,30 90,70 70,90 30,90 10,70 10,30" fill="currentColor" class="brand-color-fill" />
                   <text x="50" y="64" font-family="Arial, sans-serif" font-weight="900" font-size="34" fill="var(--bg)" text-anchor="middle">AB</text>
                 </svg>
                 <span>Allen-Bradley</span>
               </div>
               <div class="plc-brand-item siemens-brand">
-                <svg viewBox="0 0 200 40" width="100" height="20" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="32" fill="currentColor" class="brand-color-fill" letter-spacing="1">SIEMENS</text>
+                <svg viewBox="0 0 200 40" width="96" height="20">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="31" fill="currentColor" class="brand-color-fill" letter-spacing="1">SIEMENS</text>
                 </svg>
               </div>
               <div class="plc-brand-item schneider-brand">
-                <svg viewBox="0 0 240 50" width="130" height="28" aria-hidden="true">
-                  <rect x="0" y="5" width="40" height="40" rx="6" fill="currentColor" class="brand-color-fill" />
-                  <path d="M 10 32 C 15 22, 25 22, 30 14 C 28 26, 18 28, 10 32 Z" fill="var(--bg)" />
-                  <text x="50" y="33" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="currentColor">Schneider</text>
-                  <text x="150" y="33" font-family="Arial, sans-serif" font-weight="300" font-size="20" fill="currentColor">Electric</text>
+                <svg viewBox="0 0 240 50" width="126" height="26">
+                  <rect x="0" y="7" width="36" height="36" rx="7" fill="currentColor" class="brand-color-fill" />
+                  <path d="M 9 31 C 14 21, 23 21, 28 14 C 26 25, 17 27, 9 31 Z" fill="var(--bg)" />
+                  <text x="46" y="32" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="currentColor">Schneider</text>
+                  <text x="143" y="32" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="currentColor">Electric</text>
                 </svg>
               </div>
               <div class="plc-brand-item mitsubishi-brand">
-                <svg viewBox="0 0 240 50" width="135" height="28" aria-hidden="true">
+                <svg viewBox="0 0 240 50" width="130" height="26">
                   <g fill="currentColor" class="brand-color-fill">
-                    <polygon points="25,5 33,19 25,33 17,19" />
-                    <polygon points="17,19 25,33 12,40 4,26" />
-                    <polygon points="33,19 46,26 38,40 25,33" />
+                    <polygon points="25,6 33,19 25,32 17,19" />
+                    <polygon points="17,19 25,32 12,39 4,26" />
+                    <polygon points="33,19 46,26 38,39 25,32" />
                   </g>
-                  <text x="56" y="25" font-family="'Arial Black', sans-serif" font-weight="900" font-size="14" fill="currentColor">MITSUBISHI</text>
-                  <text x="56" y="38" font-family="Arial, sans-serif" font-weight="800" font-size="10" fill="currentColor" letter-spacing="1">ELECTRIC</text>
+                  <text x="56" y="24" font-family="'Arial Black', sans-serif" font-weight="900" font-size="13.5" fill="currentColor">MITSUBISHI</text>
+                  <text x="56" y="37" font-family="Arial, sans-serif" font-weight="700" font-size="9.5" fill="currentColor" letter-spacing="1">ELECTRIC</text>
                 </svg>
               </div>
               <div class="plc-brand-item toyopuc-brand">
-                <svg viewBox="0 0 160 40" width="95" height="24" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="28" fill="currentColor" class="brand-color-fill" letter-spacing="1">TOYOPUC</text>
+                <svg viewBox="0 0 160 40" width="90" height="22">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="27" fill="currentColor" class="brand-color-fill" letter-spacing="0.8">TOYOPUC</text>
                 </svg>
               </div>
               <div class="plc-brand-item omron-brand">
-                <svg viewBox="0 0 140 40" width="85" height="24" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="30" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">OMRON</text>
+                <svg viewBox="0 0 140 40" width="80" height="22">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="29" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">OMRON</text>
                 </svg>
               </div>
               <div class="plc-brand-item abb-brand">
-                <svg viewBox="0 0 100 40" width="55" height="22" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="34" fill="currentColor" class="brand-color-fill" letter-spacing="-1">ABB</text>
+                <svg viewBox="0 0 100 40" width="52" height="20">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="33" fill="currentColor" class="brand-color-fill" letter-spacing="-0.5">ABB</text>
                 </svg>
               </div>
               <div class="plc-brand-item beckhoff-brand">
-                <svg viewBox="0 0 180 40" width="100" height="22" aria-hidden="true">
-                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="28" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">BECKHOFF</text>
+                <svg viewBox="0 0 180 40" width="96" height="20">
+                  <text x="0" y="30" font-family="'Arial Black', sans-serif" font-weight="900" font-size="27" fill="currentColor" class="brand-color-fill" letter-spacing="0.5">BECKHOFF</text>
                 </svg>
               </div>
             </div>
@@ -241,19 +311,143 @@
     <!-- SERVICES -->
     <section class="section section-anchor" id="servicios">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Servicios</span>
-          <h2>Automatización industrial y desarrollo de software.</h2>
-          <p>
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              <span>Servicios</span>
+            </div>
+            <h2>Automatización industrial y desarrollo de software.</h2>
+          </div>
+          <p class="section-lead">
             Soluciones de ingeniería y digitalización adaptadas a las necesidades de cada empresa.
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card glass reveal industrial-service"><h3>Automatización industrial</h3><p>Servicios de ingeniería para control industrial, PLC, HMI, SCADA, integración y soporte en planta.</p><div class="industrial-specialties"><div class="industrial-specialty"><h4>Programación de PLC</h4><p>Allen-Bradley, Siemens, Mitsubishi, Schneider Electric, Omron, Beckhoff, ABB y Toyopuc.</p></div><div class="industrial-specialty"><h4>HMI y SCADA</h4><p>Interfaces de operación, alarmas, tendencias y adquisición de datos.</p></div><div class="industrial-specialty"><h4>Robótica industrial</h4><p>Fanuc, KUKA e integración de celdas robotizadas.</p></div><div class="industrial-specialty"><h4>Visión artificial</h4><p>Inspección de piezas, calibración e integración de sistemas Cognex.</p></div><div class="industrial-specialty"><h4>Redes industriales</h4><p>EtherNet/IP, Profinet, Profibus, DeviceNet y Modbus.</p></div><div class="industrial-specialty"><h4>Instrumentación y control de procesos</h4><p>Sensores, actuadores, medición y telemetría.</p></div><div class="industrial-specialty"><h4>Control de movimiento</h4><p>Parametrización y diagnóstico de servomotores y variadores de frecuencia.</p></div><div class="industrial-specialty"><h4>Ingeniería eléctrica</h4><p>Diseño de esquemas eléctricos y sistemas de control.</p></div><div class="industrial-specialty"><h4>Seguridad de máquinas</h4><p>Interlocks, diagnóstico e integración de sistemas de seguridad según alcance.</p></div><div class="industrial-specialty"><h4>Puesta en marcha y soporte</h4><p>Diagnóstico, optimización, modificaciones y asistencia a producción.</p></div></div><a class="btn secondary" href="#contacto">Solicitar reunión técnica</a></article>
+        <!-- Primary Industrial Automation Block -->
+        <article class="industrial-flagship reveal">
+          <div class="flagship-header">
+            <div class="flagship-title-wrap">
+              <span class="icon-box icon-box-lg" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V8l5 4V8l5 4V4h4v16"/></svg>
+              </span>
+              <div>
+                <h3>Automatización industrial</h3>
+                <p>Servicios de ingeniería para control industrial, PLC, HMI, SCADA, integración y soporte en planta.</p>
+              </div>
+            </div>
+            <a class="btn secondary" href="#contacto">Solicitar reunión técnica</a>
+          </div>
 
-          <article class="service-card glass reveal">
-            
+          <div class="industrial-specialties">
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/></svg>
+              </span>
+              <div>
+                <h4>Programación de PLC</h4>
+                <p>Allen-Bradley, Siemens, Mitsubishi, Schneider Electric, Omron, Beckhoff, ABB y Toyopuc.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m6 11 3-3 3 3 4-4 2 2"/></svg>
+              </span>
+              <div>
+                <h4>HMI y SCADA</h4>
+                <p>Interfaces de operación, alarmas, tendencias y adquisición de datos.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14"/><path d="M12 21v-4"/><circle cx="12" cy="15" r="2"/><path d="m10.5 13.5-3.5-5"/><circle cx="6" cy="7" r="2"/><path d="m8 6 7-2"/><path d="m16 2 3 2-2 3"/></svg>
+              </span>
+              <div>
+                <h4>Robótica industrial</h4>
+                <p>Fanuc, KUKA e integración de celdas robotizadas.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <div>
+                <h4>Visión artificial</h4>
+                <p>Inspección de piezas, calibración e integración de sistemas Cognex.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M10.5 7.5 6.5 16.5M13.5 7.5l4 9M8 19h8"/></svg>
+              </span>
+              <div>
+                <h4>Redes industriales</h4>
+                <p>EtherNet/IP, Profinet, Profibus, DeviceNet y Modbus.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14 16 10"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/><circle cx="12" cy="14" r="1.5"/></svg>
+              </span>
+              <div>
+                <h4>Instrumentación y control de procesos</h4>
+                <p>Sensores, actuadores, medición y telemetría.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </span>
+              <div>
+                <h4>Control de movimiento</h4>
+                <p>Parametrización y diagnóstico de servomotores y variadores de frecuencia.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <div>
+                <h4>Ingeniería eléctrica</h4>
+                <p>Diseño de esquemas eléctricos y sistemas de control.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h4>Seguridad de máquinas</h4>
+                <p>Interlocks, diagnóstico e integración de sistemas de seguridad según alcance.</p>
+              </div>
+            </div>
+
+            <div class="industrial-specialty interactive-card">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+              </span>
+              <div>
+                <h4>Puesta en marcha y soporte</h4>
+                <p>Diagnóstico, optimización, modificaciones y asistencia a producción.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Software Engineering Pillars (3 balanced columns) -->
+        <div class="software-grid">
+          <article class="service-card interactive-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/></svg>
+            </span>
             <h3>Aplicaciones móviles</h3>
             <p>Aplicaciones a medida para digitalizar operaciones, gestionar servicios y conectar empresas con sus clientes.</p>
             <ul class="feature-list">
@@ -264,8 +458,10 @@
             </ul>
           </article>
 
-          <article class="service-card glass reveal">
-            
+          <article class="service-card interactive-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20"/><path d="M6 6.5h.01M9 6.5h.01"/></svg>
+            </span>
             <h3>Desarrollo web</h3>
             <p>Plataformas digitales para captar clientes, gestionar operaciones y ofrecer servicios en línea.</p>
             <ul class="feature-list">
@@ -276,8 +472,10 @@
             </ul>
           </article>
 
-          <article class="service-card glass reveal">
-            
+          <article class="service-card interactive-card reveal">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+            </span>
             <h3>Software empresarial</h3>
             <p>Sistemas a medida para simplificar tareas, centralizar información y mejorar la productividad.</p>
             <ul class="feature-list">
@@ -286,196 +484,386 @@
               <li>Reportes y bases de datos</li>
               <li>Integración con sistemas existentes</li>
             </ul>
-          </article><article class="service-card glass reveal" style="grid-column:1/-1"><h3>Inteligencia artificial aplicada a la industria y los negocios</h3><p>Desarrollo de soluciones a medida, sujeto a evaluación técnica, disponibilidad de datos y validación de cada aplicación.</p><ul class="feature-list"><li>Mantenimiento predictivo y detección de anomalías</li><li>Inspección inteligente y visión artificial</li><li>Análisis de producción y detección de pérdidas</li><li>Asistentes inteligentes para documentación y mantenimiento</li><li>Agentes de IA para tareas administrativas y comerciales</li><li>Integración con SCADA, bases de datos y sistemas empresariales</li></ul><a class="btn secondary" href="#contacto">Solicitar reunión técnica</a></article>
-
+          </article>
         </div>
 
-
+        <!-- Applied AI Split Block -->
+        <article class="ai-service-panel interactive-card reveal">
+          <div class="ai-service-intro">
+            <span class="icon-box icon-box-lg" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3>Inteligencia artificial aplicada a la industria y los negocios</h3>
+            <p>Desarrollo de soluciones a medida, sujeto a evaluación técnica, disponibilidad de datos y validación de cada aplicación.</p>
+            <a class="btn secondary" href="#contacto">Solicitar reunión técnica</a>
+          </div>
+          <ul class="feature-list ai-feature-grid">
+            <li>Mantenimiento predictivo y detección de anomalías</li>
+            <li>Inspección inteligente y visión artificial</li>
+            <li>Análisis de producción y detección de pérdidas</li>
+            <li>Asistentes inteligentes para documentación y mantenimiento</li>
+            <li>Agentes de IA para tareas administrativas y comerciales</li>
+            <li>Integración con SCADA, bases de datos y sistemas empresariales</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section class="section section-anchor" id="experiencia"><div class="container"><div class="section-head"><h2>Proyectos y experiencia internacional</h2><p>Trayectoria profesional del responsable técnico en proyectos industriales, incluyendo trabajos como subcontratista.</p></div><div class="portfolio-grid"><article class="portfolio-card glass"><div class="portfolio-body"><h3>Cummins</h3><p>North Carolina, USA</p><p><strong>Optimización de estaciones automatizadas</strong></p><p>Diagnóstico de fallas, modificaciones de secuencias, integración de visión artificial y soporte a producción.</p><div class="project-media" data-project="0" hidden></div></div></article><article class="portfolio-card glass"><div class="portfolio-body"><h3>General Motors</h3><p>Tennessee, USA</p><p><strong>Ensamblaje de baterías</strong></p><p>Puesta en marcha y optimización de una línea de ensamblaje de baterías.</p><div class="project-media" data-project="1" hidden></div></div></article><article class="portfolio-card glass"><div class="portfolio-body"><h3>Pan American Energy</h3><p>Chubut, Argentina</p><p><strong>Automatización de yacimientos petroleros</strong></p><p>Instrumentación, telemetría de pozos, supervisión y mantenimiento de sistemas de control en yacimientos operados por Pan American Energy.</p><div class="project-media" data-project="2" hidden></div></div></article><article class="portfolio-card glass"><div class="portfolio-body"><h3>Toyota</h3><p>Sudáfrica</p><p><strong>Automatización automotriz</strong></p><p>Automatización de procesos de fabricación automotriz.</p><div class="project-media" data-project="3" hidden></div></div></article><article class="portfolio-card glass"><div class="portfolio-body"><h3>KUKA Robotics</h3><p>Robótica industrial</p><p><strong>Celdas robotizadas</strong></p><p>Puesta en marcha de sistemas robotizados.</p><div class="project-media" data-project="4" hidden></div></div></article></div><a class="btn secondary" href="#contacto">Solicitar reunión técnica</a></div></section>
-<!-- CAPABILITIES -->
+    <!-- INTERNATIONAL EXPERIENCE -->
+    <section class="section section-alt section-anchor" id="experiencia">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+              <span>Experiencia</span>
+            </div>
+            <h2>Proyectos y experiencia internacional</h2>
+          </div>
+          <div class="section-lead-action">
+            <p class="section-lead">
+              Trayectoria profesional del responsable técnico en proyectos industriales, incluyendo trabajos como subcontratista.
+            </p>
+            <a class="btn secondary" href="#contacto">Solicitar reunión técnica</a>
+          </div>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card interactive-card reveal">
+            <div class="experience-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/></svg>
+              </span>
+              <span class="location-tag">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>North Carolina, USA</span>
+              </span>
+            </div>
+            <h3>Cummins</h3>
+            <p class="experience-scope"><strong>Optimización de estaciones automatizadas</strong></p>
+            <p class="experience-desc">Diagnóstico de fallas, modificaciones de secuencias, integración de visión artificial y soporte a producción.</p>
+            <div class="project-media" data-project="0" hidden></div>
+          </article>
+
+          <article class="experience-card interactive-card reveal">
+            <div class="experience-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><path d="m11 10-2 2h3l-2 2"/></svg>
+              </span>
+              <span class="location-tag">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Tennessee, USA</span>
+              </span>
+            </div>
+            <h3>General Motors</h3>
+            <p class="experience-scope"><strong>Ensamblaje de baterías</strong></p>
+            <p class="experience-desc">Puesta en marcha y optimización de una línea de ensamblaje de baterías.</p>
+            <div class="project-media" data-project="1" hidden></div>
+          </article>
+
+          <article class="experience-card interactive-card reveal">
+            <div class="experience-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/><path d="M12 14v8M9 22h6"/></svg>
+              </span>
+              <span class="location-tag">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Chubut, Argentina</span>
+              </span>
+            </div>
+            <h3>Pan American Energy</h3>
+            <p class="experience-scope"><strong>Automatización de yacimientos petroleros</strong></p>
+            <p class="experience-desc">Instrumentación, telemetría de pozos, supervisión y mantenimiento de sistemas de control en yacimientos operados por Pan American Energy.</p>
+            <div class="project-media" data-project="2" hidden></div>
+          </article>
+
+          <article class="experience-card experience-card-wide interactive-card reveal">
+            <div class="experience-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V9l5 3V9l5 3V5h4v15"/></svg>
+              </span>
+              <span class="location-tag">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Sudáfrica</span>
+              </span>
+            </div>
+            <h3>Toyota</h3>
+            <p class="experience-scope"><strong>Automatización automotriz</strong></p>
+            <p class="experience-desc">Automatización de procesos de fabricación automotriz.</p>
+            <div class="project-media" data-project="3" hidden></div>
+          </article>
+
+          <article class="experience-card experience-card-wide interactive-card reveal">
+            <div class="experience-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14"/><path d="M12 21v-4"/><circle cx="12" cy="15" r="2"/><path d="m10.5 13.5-3.5-5"/><circle cx="6" cy="7" r="2"/><path d="m8 6 7-2"/><path d="m16 2 3 2-2 3"/></svg>
+              </span>
+              <span class="location-tag">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="3"/></svg>
+                <span>Robótica industrial</span>
+              </span>
+            </div>
+            <h3>KUKA Robotics</h3>
+            <p class="experience-scope"><strong>Celdas robotizadas</strong></p>
+            <p class="experience-desc">Puesta en marcha de sistemas robotizados.</p>
+            <div class="project-media" data-project="4" hidden></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
     <section class="section section-anchor" id="capacidades">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Capacidades</span>
-          <h2>Especialización técnica en ingeniería de control y automatización.</h2>
-          <p>
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+              <span>Capacidades</span>
+            </div>
+            <h2>Especialización técnica en ingeniería de control y automatización.</h2>
+          </div>
+          <p class="section-lead">
             Ofrecemos soporte e integración técnica avanzada para sistemas industriales, asegurando robustez y continuidad operativa.
           </p>
         </div>
 
-        <div class="capabilities-grid reveal">
-          <article class="capability-card glass">
-            
-            <h3>Resolución de fallas de PLC</h3>
-            <p>Diagnóstico y resolución rápida de fallas en controladores lógicos programables.</p>
+        <div class="capabilities-grid">
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <div>
+              <h3>Resolución de fallas de PLC</h3>
+              <p>Diagnóstico y resolución rápida de fallas en controladores lógicos programables.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Soporte HMI/SCADA</h3>
-            <p>Mantenimiento, desarrollo y optimización de interfaces de operación y sistemas SCADA.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <div>
+              <h3>Soporte HMI/SCADA</h3>
+              <p>Mantenimiento, desarrollo y optimización de interfaces de operación y sistemas SCADA.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Integración de sistemas de control</h3>
-            <p>Conexión e integración de plataformas de hardware y software industrial.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </span>
+            <div>
+              <h3>Integración de sistemas de control</h3>
+              <p>Conexión e integración de plataformas de hardware y software industrial.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Redes industriales</h3>
-            <p>Configuración y diagnóstico de redes industriales y protocolos de comunicación.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg>
+            </span>
+            <div>
+              <h3>Redes industriales</h3>
+              <p>Configuración y diagnóstico de redes industriales y protocolos de comunicación.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Soporte en puesta en marcha</h3>
-            <p>Acompañamiento en sitio y validación de sistemas de automatización durante el arranque.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </span>
+            <div>
+              <h3>Soporte en puesta en marcha</h3>
+              <p>Acompañamiento en sitio y validación de sistemas de automatización durante el arranque.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Soporte técnico remoto</h3>
-            <p>Asistencia remota eficiente para resolver incidencias de automatización de manera ágil.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3ZM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/></svg>
+            </span>
+            <div>
+              <h3>Soporte técnico remoto</h3>
+              <p>Asistencia remota eficiente para resolver incidencias de automatización de manera ágil.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Relevamientos de sitio</h3>
-            <p>Inspecciones técnicas de campo para documentar el estado actual de sistemas de control.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </span>
+            <div>
+              <h3>Relevamientos de sitio</h3>
+              <p>Inspecciones técnicas de campo para documentar el estado actual de sistemas de control.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Informes técnicos</h3>
-            <p>Elaboración de reportes de diagnóstico, propuestas de mejora y especificaciones.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <div>
+              <h3>Informes técnicos</h3>
+              <p>Elaboración de reportes de diagnóstico, propuestas de mejora y especificaciones.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Coordinación de clientes</h3>
-            <p>Enlace y gestión de proyectos con clientes de habla hispana en Latinoamérica.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <h3>Coordinación de clientes</h3>
+              <p>Enlace y gestión de proyectos con clientes de habla hispana en Latinoamérica.</p>
+            </div>
           </article>
 
-          <article class="capability-card glass">
-            
-            <h3>Soporte para propuestas</h3>
-            <p>Asistencia en la cotización y definición técnica de alcances para proyectos.</p>
+          <article class="capability-card interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <div>
+              <h3>Soporte para propuestas</h3>
+              <p>Asistencia en la cotización y definición técnica de alcances para proyectos.</p>
+            </div>
           </article>
         </div>
       </div>
-    
-
     </section>
+
+    <!-- INDUSTRIES -->
+    <section class="section section-alt section-anchor" id="industrias">
+      <div class="container">
+        <div class="industries-panel interactive-card reveal">
+          <div class="industries-primary">
+            <div class="section-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20"/><path d="M5 20V8l5 4V8l5 4V4h4v16"/></svg>
+              <span>Sectores industriales</span>
+            </div>
+            <h2>Industrias y experiencia técnica</h2>
+            <p>Automotriz y autopartes, alimentos, envases, metalmecánica y farmacéutica: sectores objetivo para proyectos de control y modernización.</p>
+          </div>
+          <div class="industries-secondary">
+            <p>Experiencia profesional en proyectos vinculados a GM y Cummins: Bodyshop, robots Fanuc, PLC Allen-Bradley e integración de señales e interlocks Atlas Copco desde el PLC.</p>
+            <a class="btn" href="#contacto">
+              <span>Solicitar reunión técnica</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- PROCESS -->
     <section class="section section-anchor" id="proceso">
       <div class="container process">
-        <div class="process-panel glass reveal">
-          <span class="kicker">Método de trabajo</span>
+        <div class="process-panel reveal">
+          <div class="section-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <span>Método de trabajo</span>
+          </div>
           <h2>Del problema real a una solución funcionando.</h2>
           <p>
             No se trata solo de hacer una página bonita o una app. La idea es entender el proceso, diseñar una solución mantenible y dejar algo que puedas usar, mejorar y escalar.
           </p>
         </div>
 
-        <div class="steps">
-          <article class="step glass reveal">
-            <div class="step-number">01</div>
+        <ol class="steps">
+          <li class="step interactive-card reveal">
+            <span class="step-number" aria-hidden="true">01</span>
             <div>
               <h3>Diagnóstico y alcance</h3>
               <p>Revisamos qué necesitas, para quién es la solución, qué problema resuelve y qué restricciones técnicas existen.</p>
             </div>
-          </article>
+          </li>
 
-          <article class="step glass reveal">
-            <div class="step-number">02</div>
+          <li class="step interactive-card reveal">
+            <span class="step-number" aria-hidden="true">02</span>
             <div>
               <h3>Diseño técnico y visual</h3>
               <p>Definimos arquitectura, pantallas, tecnologías, integraciones y una experiencia visual alineada a tu marca.</p>
             </div>
-          </article>
+          </li>
 
-          <article class="step glass reveal">
-            <div class="step-number">03</div>
+          <li class="step interactive-card reveal">
+            <span class="step-number" aria-hidden="true">03</span>
             <div>
               <h3>Desarrollo e integración</h3>
               <p>Construimos el producto con versiones funcionales, validación continua e integración con APIs, bases de datos o sistemas industriales.</p>
             </div>
-          </article>
+          </li>
 
-          <article class="step glass reveal">
-            <div class="step-number">04</div>
+          <li class="step interactive-card reveal">
+            <span class="step-number" aria-hidden="true">04</span>
             <div>
               <h3>Pruebas, entrega y soporte</h3>
               <p>Probamos, corregimos, documentamos y dejamos la solución lista para usar, con soporte según el tipo de proyecto.</p>
             </div>
-          </article>
-
-        </div>
-
-
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- PORTFOLIO -->
-    <section class="section section-anchor" id="portfolio">
+    <section class="section section-alt section-anchor" id="portfolio">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Portfolio</span>
-          <h2>Soluciones que se pueden adaptar a clientes reales.</h2>
-          <p>Estos bloques muestran áreas de trabajo y ejemplos de proyectos que TechSolutions puede construir y personalizar.</p>
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+              <span>Portfolio</span>
+            </div>
+            <h2>Soluciones que se pueden adaptar a clientes reales.</h2>
+          </div>
+          <p class="section-lead">Estos bloques muestran áreas de trabajo y ejemplos de proyectos que TechSolutions puede construir y personalizar.</p>
         </div>
 
         <div class="portfolio-grid">
-          <article class="portfolio-card glass reveal">
-            <div class="portfolio-top">
-              
+          <article class="portfolio-card interactive-card reveal">
+            <div class="portfolio-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 18h.01"/></svg>
+              </span>
               <span class="portfolio-tag">Mobile</span>
             </div>
-            <div class="portfolio-body">
-              <h3>App de servicios bajo demanda</h3>
-              <p>Aplicación tipo marketplace con usuarios, proveedores, ubicación, notificaciones y panel de gestión.</p>
-            </div>
+            <h3>App de servicios bajo demanda</h3>
+            <p>Aplicación tipo marketplace con usuarios, proveedores, ubicación, notificaciones y panel de gestión.</p>
           </article>
 
-          <article class="portfolio-card glass reveal">
-            <div class="portfolio-top">
-              
+          <article class="portfolio-card interactive-card reveal">
+            <div class="portfolio-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V8l5 4V8l5 4V4h4v16"/></svg>
+              </span>
               <span class="portfolio-tag">Industrial</span>
             </div>
-            <div class="portfolio-body">
-              <h3>Sistema de control de planta</h3>
-              <p>Integración de PLC, HMI/SCADA, alarmas, adquisición de datos y soporte a producción en tiempo real.</p>
-            </div>
+            <h3>Sistema de control de planta</h3>
+            <p>Integración de PLC, HMI/SCADA, alarmas, adquisición de datos y soporte a producción en tiempo real.</p>
           </article>
 
-          <article class="portfolio-card glass reveal">
-            <div class="portfolio-top">
-              
+          <article class="portfolio-card interactive-card reveal">
+            <div class="portfolio-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M9 10v10"/></svg>
+              </span>
               <span class="portfolio-tag">Business</span>
             </div>
-            <div class="portfolio-body">
-              <h3>Software interno para empresas</h3>
-              <p>Herramientas Windows o web para reportes, inventario, gestión operativa, automatización y control documental.</p>
-            </div>
+            <h3>Software interno para empresas</h3>
+            <p>Herramientas Windows o web para reportes, inventario, gestión operativa, automatización y control documental.</p>
           </article>
-
         </div>
-
-
       </div>
     </section>
 
-    <section class="section section-anchor" id="industrias"><div class="container"><div class="section-head"><h2>Industrias y experiencia técnica</h2><p>Automotriz y autopartes, alimentos, envases, metalmecánica y farmacéutica: sectores objetivo para proyectos de control y modernización.</p><p>Experiencia profesional en proyectos vinculados a GM y Cummins: Bodyshop, robots Fanuc, PLC Allen-Bradley e integración de señales e interlocks Atlas Copco desde el PLC.</p><a class="btn" href="#contacto">Solicitar reunión técnica</a></div></div></section>
     <!-- ABOUT -->
     <section class="section section-anchor" id="nosotros">
       <div class="container about-grid">
-        <article class="about-card glass reveal">
-          <span class="kicker">Por qué TechSolutions</span>
+        <article class="about-copy reveal">
+          <div class="section-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+            <span>Por qué TechSolutions</span>
+          </div>
           <h2>Experiencia técnica real aplicada a soluciones digitales.</h2>
           <p>
             TechSolutions nace de combinar desarrollo de software con experiencia directa en automatización, control industrial, diagnóstico, puesta en marcha y soporte en producción.
@@ -485,70 +873,82 @@
           </p>
         </article>
 
-        <article class="about-card glass reveal">
-          <div class="stats-grid">
-            <div class="stat">
-              <strong>PLC</strong>
-              <span>Control industrial y automatización</span>
-            </div>
-            <div class="stat">
-              <strong>Apps</strong>
-              <span>Soluciones móviles a medida</span>
-            </div>
-            <div class="stat">
-              <strong>Web</strong>
-              <span>Sitios rápidos y responsivos</span>
-            </div>
-            <div class="stat">
-              <strong>Win</strong>
-              <span>Software y herramientas internas</span>
-            </div>
+        <div class="stats-matrix">
+          <div class="stat interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3"/></svg>
+            </span>
+            <strong>PLC</strong>
+            <span>Control industrial y automatización</span>
           </div>
-        </article>
+          <div class="stat interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/></svg>
+            </span>
+            <strong>Apps</strong>
+            <span>Soluciones móviles a medida</span>
+          </div>
+          <div class="stat interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+            </span>
+            <strong>Web</strong>
+            <span>Sitios rápidos y responsivos</span>
+          </div>
+          <div class="stat interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <strong>Win</strong>
+            <span>Software y herramientas internas</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- REPRESENTACION LATAM / PARTNERSHIP -->
-    <section class="section section-anchor" id="representacion">
+    <!-- PARTNERSHIPS -->
+    <section class="section section-alt section-anchor" id="representacion">
       <div class="container representation-grid">
         <div class="representation-copy reveal">
-          <span class="kicker">Alianzas estratégicas</span>
+          <div class="section-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
+            <span>Alianzas estratégicas</span>
+          </div>
           <h2>Alianzas estratégicas y servicios de ingeniería</h2>
           <p class="representation-text">
             TechSolutions puede actuar como socio técnico-comercial local en Argentina para empresas internacionales de ingeniería de control que buscan soporte de habla hispana en Latinoamérica.
           </p>
-          
-          <div class="partnership-details">
-            <div class="detail-item">
-              
-              <div class="detail-content">
-                <strong>Rol propuesto</strong>
-                <p>Representante Técnico de Habla Hispana – Latinoamérica.</p>
-              </div>
-            </div>
-            
-            <div class="detail-item">
-              
-              <div class="detail-content">
-                <strong>Sin autoridad contractual</strong>
-                <p>TechSolutions puede apoyar en el desarrollo de oportunidades, la coordinación técnica y la comunicación con el cliente, mientras que las propuestas comerciales y los contratos finales son aprobados por la empresa principal.</p>
-              </div>
-            </div>
-          </div>
 
-          <div class="partnership-badge glass">
-            
+          <div class="partnership-badge interactive-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
             <div class="badge-text">
               <strong>Socio Técnico Local</strong>
               <span>Estructura flexible y soporte comercial para clientes regionales.</span>
             </div>
           </div>
         </div>
-        <div class="representation-visual reveal" aria-hidden="true">
-          <div class="visual-globe">
-            <div class="node node-ar" data-label="Argentina">🇦🇷</div>
-            <div class="node node-latam" data-label="LATAM">🌎</div>
-            <div class="connection-line"></div>
+
+        <div class="partnership-details">
+          <div class="detail-item interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg>
+            </span>
+            <div class="detail-content">
+              <strong>Rol propuesto</strong>
+              <p>Representante Técnico de Habla Hispana – Latinoamérica.</p>
+            </div>
+          </div>
+
+          <div class="detail-item interactive-card reveal">
+            <span class="icon-box icon-box-sm" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 8v4M12 16h.01"/></svg>
+            </span>
+            <div class="detail-content">
+              <strong>Sin autoridad contractual</strong>
+              <p>TechSolutions puede apoyar en el desarrollo de oportunidades, la coordinación técnica y la comunicación con el cliente, mientras que las propuestas comerciales y los contratos finales son aprobados por la empresa principal.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -557,40 +957,55 @@
     <!-- CONTACT -->
     <section class="section section-anchor" id="contacto">
       <div class="container contact-wrap">
-        <article class="contact-card glass reveal">
-          <span class="kicker">Contacto</span>
+        <article class="contact-info reveal">
+          <div class="section-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+            <span>Contacto</span>
+          </div>
           <h2>Hablemos de tu próximo proyecto.</h2>
           <p>
             Cuéntame qué necesitas construir: una app, una web, un software Windows o una solución industrial. Revisamos alcance, tiempos y próximos pasos.
           </p>
 
           <div class="contact-links">
-            <a class="contact-link" href="tel:+542974176615"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg><span><strong>Teléfono</strong><span>+54 297 417 6615</span></span>
+            <a class="contact-link interactive-card" href="tel:+542974176615">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg>
+              </span>
+              <span><strong>Teléfono</strong><span>+54 297 417 6615</span></span>
             </a>
 
-            <a class="contact-link" href="mailto:techsolution.cod@gmail.com"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>Email</strong><span>techsolution.cod@gmail.com</span></span>
+            <a class="contact-link interactive-card" href="mailto:techsolution.cod@gmail.com">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <span><strong>Email</strong><span>techsolution.cod@gmail.com</span></span>
             </a>
 
-            <div class="contact-notice reveal">
-              
+            <a class="contact-link interactive-card" href="https://wa.me/542974176615" target="_blank" rel="noopener">
+              <span class="icon-box icon-box-sm" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.5a8.5 8.5 0 1 1 16.3-4z"/><path d="M9 8c-2 2 3 7 5 5l1-1"/></svg>
+              </span>
+              <span><strong>WhatsApp</strong><span>Enviar mensaje directo</span></span>
+            </a>
+
+            <div class="contact-notice">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
               <p>Contacto corporativo disponible para consultas sobre alianzas internacionales.</p>
             </div>
-
-            <a class="contact-link" href="https://wa.me/542974176615" target="_blank" rel="noopener"><svg class="contact-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.5a8.5 8.5 0 1 1 16.3-4z"/><path d="M9 8c-2 2 3 7 5 5l1-1"/></svg><span><strong>WhatsApp</strong><span>Enviar mensaje directo</span></span>
-            </a>
           </div>
         </article>
 
-        <article class="contact-card glass reveal">
+        <article class="contact-form-panel interactive-card reveal">
           <form class="form" id="contactForm" novalidate>
             <div class="form-row">
               <div class="form-group">
                 <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required>
               </div>
               <div class="form-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@email.com" required>
               </div>
             </div>
 
@@ -598,11 +1013,12 @@
               <label for="servicio">Servicio de interés</label>
               <select id="servicio" name="servicio" required>
                 <option value="">Selecciona un servicio</option>
+                <option value="Automatización industrial">Automatización industrial</option>
+                <option value="Inteligencia artificial">Inteligencia artificial</option>
+                <option value="Software empresarial">Software empresarial</option>
                 <option value="Aplicación móvil">Aplicación móvil</option>
                 <option value="Página web">Página web</option>
-                <option value="Software empresarial">Software empresarial</option>
-                <option value="Automatización industrial">Automatización industrial</option>
-                <option value="Inteligencia artificial">Inteligencia artificial</option><option value="Consultoría técnica">Consultoría técnica</option>
+                <option value="Consultoría técnica">Consultoría técnica</option>
               </select>
             </div>
 
@@ -611,7 +1027,10 @@
               <textarea id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
             </div>
 
-            <button class="btn" type="submit">Enviar mensaje</button>
+            <button class="btn" type="submit">
+              <span>Enviar mensaje</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
             <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
             <p class="form-note">El mensaje se enviará directamente desde la página.</p>
           </form>
@@ -623,19 +1042,13 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>© 2026 TechSolutions. Todos los derechos reservados.</p>
-      <p>Tecnología • Innovación • Soluciones</p>
+      <p>Ingeniería de control, automatización industrial y software</p>
     </div>
   </footer>
 
-  <!-- 
-    Backend URL:
-    - Local: http://localhost:3000
-    - Deploy example: https://tu-backend.onrender.com
-    Cambia esta URL cuando subas el backend a producción.
-  -->
   <script>
     window.TECHSOLUTIONS_API_URL = "https://techsolution-website.onrender.com";
   </script>
-  <script src="script.js?v=2.2"></script>
+  <script src="script.js?v=4.0"></script>
 </body>
 </html>
